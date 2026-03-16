@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fruit Sticker Archive</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+* {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+margin: 0;
+padding: 0;
+      box-sizing: border-box;
+
+}
+
+header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 15px;
+  width: 100%;
+  border-bottom: 1px solid black;
+  font-size: 13pt;
+  align-items: center;
+
+}
+
+header a {
+  justify-self: end;
+}
+
+body {
+      overflow-x: hidden;
+
+}
+.stickers {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+a {
+    color: black;
+}
+
+img {
+        max-width: 100%;
+        height: auto;
+                filter: drop-shadow(1px 3px 4px #00000078);
+}
+
+.dropdown-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    padding: 10px;
+    
+}
+
+.dropbtn {
+  color: black;
+  border: 1px black solid;
+  background-color: white;
+  padding: 5px;
+  font-size: 13px;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color:white;
+  min-width: 100px;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #e7e7e7;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+        
+
+    @media screen and (max-width: 600px) { 
+          header {
+    font-size: 10px;
+  }
+    .stickers {
+    grid-template-columns: 1fr;
+    }
+    
+    .dropdown-container {
+      justify-content: center;
+    }
+
+    .dropbtn {
+    text-align: center;
+
+    }
+  }
+
+
+    </style>
+</head>
+
+
+<body>
+
+<header>
+    <div>Fruit Sticker Archive</div>
+        <a class="about" href="about/about.html">About</a>
+</header>
+
+<div class="dropdown-container">
+
+<div class="dropdown">
+<button class="dropbtn">Fruit Kind ⌄</button>
+<div class="dropdown-content">
+    <a href="#">Apple</a>
+    <a href="#">Banana</a>
+    <a href="#">Kiwi</a>
+    <a href="#">Orange</a>
+</div>
+</div>
+
+<div class="dropdown">
+        <button class="dropbtn">Country ⌄</button>
+        <div class="dropdown-content">
+            <a href="#">Canada</a>
+            <a href="#">Mexico</a>
+            <a href="#">USA</a>
+</div>
+</div>
+
+    <div class="dropdown">
+                <button class="dropbtn">Brand ⌄</button>
+                <div class="dropdown-content">
+                    <a href="#">Dole</a>
+                    <a href="#">Chiquita</a>
+        </div>
+    </div>
+
+</div>
+
+    <div class="stickers">
+        <a href="stickers/double-happiness.html"><img src="assets/1 - DoubleHappiness.png" alt="double happiness"></a>
+        <a href="stickers/halos.html"><img src="assets/1 - Halos.png" alt="halos"></a>
+        <a href="stickers/jaffa.html"> <img src="assets/1 - Jaffa Red Pomelo- Palestinian Colors.png" alt="jaffa"></a>
+        <img src="assets/1 - Jaffa Sweetie.png" alt="jaffa">
+        <img src="assets/1 - Mike's Melons.png" alt="Mike's Melons">
+        <img src="assets/1 - SlimCado.png" alt="SlimCado">
+        <img src="assets/1- CHIQUITA STICKER.png" alt="Chiquita">
+
+    </div>
+
+    
+</body>
+
+</html>
